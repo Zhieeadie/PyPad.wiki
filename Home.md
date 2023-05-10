@@ -28,7 +28,7 @@ PyPad is an open-source Python notepad designed to provide a seamless and effici
 
 We welcome contributions from developers of all skill levels. Whether you want to fix a bug, implement a new feature, or suggest improvements, your efforts are highly appreciated! Visit our [GitHub repository](https://github.com/Zhieeadie/PyPad) to get started.
 
-Join our community on the official PyPad Discord server to connect with like-minded individuals, seek help, and share your PyPad experience!
+Join our community on the official PyPad Discord server to connect with like-minded individuals, seek help, and share your PyPad experience! _soon_
 
 Let's embrace the power of open-source together and create the ultimate Python notepad for all!
 
