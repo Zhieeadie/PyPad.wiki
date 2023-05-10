@@ -18,11 +18,11 @@ PyPad is an open-source Python notepad designed to provide a seamless and effici
 
 - **Text File Management**: PyPad excels at handling .txt files, allowing you to effortlessly create, open, edit, and save your text files. Its streamlined file management ensures easy organization and quick access to your documents.
 
-- **Syntax Highlighting**: PyPad provides syntax highlighting for a wide range of programming languages, making it a handy tool for developers. The colorful code representation enhances readability and helps spot errors more easily.
+- **Syntax Highlighting**: PyPad provides syntax highlighting for a wide range of programming languages, making it a handy tool for developers. The colorful code representation enhances readability and helps spot errors more easily. _wip_
 
-- **Customizable Preferences**: Tailor PyPad to your preferences with customizable settings. Adjust the font style, size, and color scheme to create a personalized writing environment that suits your needs.
+- **Customizable Preferences**: Tailor PyPad to your preferences with customizable settings. Adjust the font style, size, and color scheme to create a personalized writing environment that suits your needs. _wip_
 
-- **Markdown Support**: Seamlessly write and preview Markdown documents within PyPad. Boost your productivity by easily formatting text, creating headings, lists, and inserting links without leaving the application.
+- **Markdown Support**: Seamlessly write and preview Markdown documents within PyPad. Boost your productivity by easily formatting text, creating headings, lists, and inserting links without leaving the application. _wip_
 
 ## Get Involved!
 
